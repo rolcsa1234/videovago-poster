@@ -1,9 +1,11 @@
 {
   "video": "videos/w48-lm1.mp4",
   "publish": true,
-  "csak_tiktok": true,
   "tiktok": {
     "caption": "Nincs vágóm, nincs grafikusom: ezt a videót az AI vágta.\nEgyetlen AI-előfizetés kell hozzá: én a Claude Code-dal vágom az összes videómat.\nKövess be, a teljes folyamatot is megmutatom.\n\n#ai #claude #videóvágás",
     "publish_at": "2026-12-02T18:45:00+01:00"
-  }
+  },
+  "caption": "Nincs vágóm, nincs grafikusom: ezt a videót az AI vágta.\nEgyetlen AI-előfizetés kell hozzá: én a Claude Code-dal vágom az összes videómat.\nKövess be, a teljes folyamatot is megmutatom.\n\n#ai #claude #videóvágás",
+  "publish_at": "2026-12-02T19:00:00+01:00",
+  "cover": "videos/w48-lm1.jpg"
 }
