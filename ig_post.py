@@ -79,9 +79,11 @@ def _start_tunnel() -> tuple[subprocess.Popen, Path, str]:
     return proc, logp, url
 
 
-def _wait_public(url: str, tries: int = 14) -> bool:
+def _wait_public(url: str, wait_s: float = 75) -> bool:
+    # 11-28: ~25 mp kevés volt az alagútnak (a poszt 5 percet késett) → 75 mp-es határidő
+    deadline = time.monotonic() + wait_s
     time.sleep(2)
-    for _ in range(tries):
+    while time.monotonic() < deadline:
         try:
             req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "curl/8"})
             with urllib.request.urlopen(req, timeout=8) as r:
