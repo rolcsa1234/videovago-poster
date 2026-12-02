@@ -1,9 +1,11 @@
 {
   "video": "videos/w49-nl3.mp4",
   "publish": true,
-  "csak_tiktok": true,
   "tiktok": {
     "caption": "Ha kevés a nézésed, nem az algoritmus a hibás.\nVagy jobban kell kivitelezned, vagy kérj segítséget: egy bejárt utat kell lekövetni, nem újat feltalálni.\nNeked melyik nehezebb: a tanulás vagy a kivitelezés?\n\n#ai #aimodell #aiofm",
     "publish_at": "2026-12-06T17:45:00+01:00"
-  }
+  },
+  "caption": "Ha kevés a nézésed, nem az algoritmus a hibás.\nVagy jobban kell kivitelezned, vagy kérj segítséget: egy bejárt utat kell lekövetni, nem újat feltalálni.\nNeked melyik nehezebb: a tanulás vagy a kivitelezés?\n\n#ai #aimodell #aiofm",
+  "publish_at": "2026-12-06T18:00:00+01:00",
+  "cover": "videos/w49-nl3.jpg"
 }
