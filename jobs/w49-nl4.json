@@ -1,9 +1,11 @@
 {
   "video": "videos/w49-nl4.mp4",
   "publish": true,
-  "csak_tiktok": true,
   "tiktok": {
     "caption": "Az első hónapban százból egynek jön be.\nHa rögtön nagy eredményt vársz, és nem jön össze, csalódás lesz belőle, pedig nem ez a cél.\nTe mit vársz az első hónaptól?\n\n#ai #aimodell #aiofm",
     "publish_at": "2026-12-08T18:45:00+01:00"
-  }
+  },
+  "caption": "Az első hónapban százból egynek jön be.\nHa rögtön nagy eredményt vársz, és nem jön össze, csalódás lesz belőle, pedig nem ez a cél.\nTe mit vársz az első hónaptól?\n\n#ai #aimodell #aiofm",
+  "publish_at": "2026-12-08T19:00:00+01:00",
+  "cover": "videos/w49-nl4.jpg"
 }
