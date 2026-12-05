@@ -1,9 +1,11 @@
 {
   "video": "videos/w49-lm9.mp4",
   "publish": true,
-  "csak_tiktok": true,
   "tiktok": {
     "caption": "313 hangeffekt van a videómban, és egyiket sem én raktam be.\nB-rollt és zenét keres, lehalkítja a zenét, amikor beszélek, és a képminőséget is beállítja.\nKövess be, a teljes folyamatot is megmutatom.\n\n#ai #claudecode #videóvágás",
     "publish_at": "2026-12-09T18:45:00+01:00"
-  }
+  },
+  "caption": "313 hangeffekt van a videómban, és egyiket sem én raktam be.\nB-rollt és zenét keres, lehalkítja a zenét, amikor beszélek, és a képminőséget is beállítja.\nKövess be, a teljes folyamatot is megmutatom.\n\n#ai #claudecode #videóvágás",
+  "publish_at": "2026-12-09T19:00:00+01:00",
+  "cover": "videos/w49-lm9.jpg"
 }
