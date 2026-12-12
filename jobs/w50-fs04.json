@@ -1,9 +1,11 @@
 {
   "video": "videos/w50-fs04.mp4",
   "publish": true,
-  "csak_tiktok": true,
   "tiktok": {
     "caption": "Buliztam, el voltam, és közben mégis jött a pénz.\nEgy ingyenes AI-chatbot dolgozott helyettem, amíg én semmit sem csináltam.\nA legtöbben ezt a lépést kihagyják. Te beállítottad?\n\n#ai #chatbot #aiofm",
     "publish_at": "2026-12-16T18:45:00+01:00"
-  }
+  },
+  "caption": "Buliztam, el voltam, és közben mégis jött a pénz.\nEgy ingyenes AI-chatbot dolgozott helyettem, amíg én semmit sem csináltam.\nA legtöbben ezt a lépést kihagyják. Te beállítottad?\n\n#ai #chatbot #aiofm",
+  "publish_at": "2026-12-16T19:00:00+01:00",
+  "cover": "videos/w50-fs04.jpg"
 }
