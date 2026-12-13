@@ -1,9 +1,11 @@
 {
   "video": "videos/w50-fs05.mp4",
   "publish": true,
-  "csak_tiktok": true,
   "tiktok": {
     "caption": "Ez a hook több mint tízezer lájkot hozott.\nÖsszegyűjtöttem a bevált hookokat és captionöket, meg 23 TikTok-profilt, amiből ötletet meríthetsz.\nA trendek változnak, a lista velük együtt frissül.\n\n#tiktok #hook #aiofm",
     "publish_at": "2026-12-17T18:45:00+01:00"
-  }
+  },
+  "caption": "Ez a hook több mint tízezer lájkot hozott.\nÖsszegyűjtöttem a bevált hookokat és captionöket, meg 23 TikTok-profilt, amiből ötletet meríthetsz.\nA trendek változnak, a lista velük együtt frissül.\n\n#tiktok #hook #aiofm",
+  "publish_at": "2026-12-17T19:00:00+01:00",
+  "cover": "videos/w50-fs05.jpg"
 }
