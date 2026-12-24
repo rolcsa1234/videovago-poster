@@ -1,0 +1,13 @@
+{
+  "video": "_nagy/adventi_haz_1224.mp4",
+  "publish": true,
+  "caption": "Az első 28 napom: 1510 dollár egy lánnyal, aki nem létezik.\nRendszer kellett hozzá, nem szerencse.\nÍrd kommentbe: KEZDÉS, és elküldöm a sorrendet.\n\n#ofm #aimodell #ai #magyar",
+  "publish_at": "2026-12-24T19:00:00+01:00",
+  "darabok": {
+    "ag": "nagy/adventi_haz_1224",
+    "sha256": "48ca45d810ee804ce81282e58f288529c8300b90ba9ef4a491ac80fcc8c46ab2",
+    "meret": 101920356,
+    "db": 2
+  },
+  "cover": "videos/adventi_haz_1224.jpg"
+}
